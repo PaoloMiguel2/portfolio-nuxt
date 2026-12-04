@@ -3,9 +3,13 @@ export function setupNavbar(){
 const burg = document.getElementById("burger");
 const mainMenu = document.getElementById("menu");
 
-burg.addEventListener("click", () => {
+ if (!burg || !mainMenu) {
+  return
+ }
+
+ burg.addEventListener("click", () => {
   mainMenu.classList.toggle("hidden");
-});
+ });
 }
 
 
